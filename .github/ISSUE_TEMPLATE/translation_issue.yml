@@ -1,0 +1,28 @@
+name: Translation issue
+description: Report incorrect, missing, or awkward Arabic text
+title: "[Translation]: "
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Current Arabic text
+      description: Paste the exact text you saw, or attach a screenshot.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where does it appear?
+      placeholder: "e.g. Abigail dialogue, Spring 5"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+      description: Optional, but very helpful.
+  - type: input
+    id: versions
+    attributes:
+      label: Mod and SMAPI versions
+      placeholder: "e.g. mod v1.0.10, SMAPI 4.x"
