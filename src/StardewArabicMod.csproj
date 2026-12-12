@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    بناء المود (Stardew Valley 1.5.6 / SMAPI 3.18+):
+      dotnet build -c Release -p:GamePath="C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley"
+    أو ضع مسار اللعبة في متغير بيئة StardewValleyPath.
+    الناتج: bin\Release\net452\StardewArabicMod.dll — انسخه فوق الملف القديم في مجلد المود.
+    يحتاج .NET SDK 8 (أو أحدث)؛ حزمة Microsoft.NETFramework.ReferenceAssemblies.net452
+    تُنزَّل تلقائيًا من NuGet عند أول بناء.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net452</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>StardewArabicMod</AssemblyName>
+    <RootNamespace>StardewArabicMod</RootNamespace>
+    <Nullable>disable</Nullable>
+    <Deterministic>true</Deterministic>
+    <GamePath Condition="'$(GamePath)' == ''">$(StardewValleyPath)</GamePath>
+    <GamePath Condition="'$(GamePath)' == ''">$(ProgramFiles(x86))\Steam\steamapps\common\Stardew Valley</GamePath>
+    <GamePath Condition="'$(GamePath)' == ''">$(ProgramFiles)\Steam\steamapps\common\Stardew Valley</GamePath>
+    <SmapiPath Condition="'$(SmapiPath)' == ''">$(GamePath)</SmapiPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net452" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- مراجع اللعبة وSMAPI: تُقرأ من مجلد اللعبة المثبّت (لا تُضمَّن في المود). -->
+  <ItemGroup>
+    <Reference Include="Stardew Valley">
+      <HintPath>$(GamePath)/Stardew Valley.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="StardewModdingAPI">
+      <HintPath>$(SmapiPath)/StardewModdingAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(SmapiPath)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(SmapiPath)/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoGame.Framework">
+      <HintPath>$(GamePath)/MonoGame.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="xTile">
+      <HintPath>$(GamePath)/xTile.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+
+  <Target Name="CheckGamePath" BeforeTargets="BeforeBuild">
+    <Error Condition="!Exists('$(GamePath)/Stardew Valley.dll')"
+           Text="لم أجد Stardew Valley.dll في '$(GamePath)'. مرّر المسار الصحيح: dotnet build -p:GamePath=&quot;...\Stardew Valley&quot;" />
+    <Error Condition="!Exists('$(SmapiPath)/StardewModdingAPI.dll')"
+           Text="لم أجد StardewModdingAPI.dll في '$(SmapiPath)'. ثبّت SMAPI أولًا، أو مرّر -p:SmapiPath=&quot;...&quot;." />
+  </Target>
+</Project>
