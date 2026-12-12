@@ -16,7 +16,19 @@
 
 ## صور من اللعبة
 
+![شاشة العنوان بالعربية](docs/screenshots/title-arabic.png)
+
 ![فقاعة كلام عربية وزر تخطي بالعربية](docs/screenshots/screenshot-1.jpg)
+
+![شعار وادي ستارديو](docs/screenshots/logo-arabic.png)
+
+![شاشة العنوان](docs/screenshots/title-screen-arabic.jpg)
+
+![قنوات التلفاز بالعربية](docs/screenshots/tv-arabic.jpg)
+
+![قارئة الطالع بالعربية](docs/screenshots/fortune-arabic.jpg)
+
+![رسالة هدية البذور بالعربية](docs/screenshots/seeds-arabic.jpg)
 
 
 ## المميزات
@@ -108,7 +120,19 @@ Arabic pixel font (Dg Forsha) rendered in-game.
 
 ## Screenshots
 
+![Arabic title screen](docs/screenshots/title-arabic.png)
+
 ![Arabic speech bubble and Arabic skip button](docs/screenshots/screenshot-1.jpg)
+
+![Arabic logo](docs/screenshots/logo-arabic.png)
+
+![Title screen](docs/screenshots/title-screen-arabic.jpg)
+
+![TV channels in Arabic](docs/screenshots/tv-arabic.jpg)
+
+![Fortune teller in Arabic](docs/screenshots/fortune-arabic.jpg)
+
+![Seed gift message in Arabic](docs/screenshots/seeds-arabic.jpg)
 
 
 ## Features
