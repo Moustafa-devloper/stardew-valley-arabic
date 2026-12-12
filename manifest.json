@@ -1,10 +1,10 @@
 {
-  "Author": "Manus AI",
+  "Author": "Manus AI (نشر وإصلاحات: @GKD55)",
   "Description": "تعريب عربي مستقل لـ Stardew Valley: حوارات وقوائم وأغراض ومهام ورسائل، مع ربط حروف عربية وخط بكسل عربي. يعمل على 1.5.6 (عبر SMAPI 3.18+) وعلى 1.6 (عبر SMAPI 4) — انظر CHANGELOG_AR.md.",
   "EntryDll": "StardewArabicMod.dll",
   "MinimumApiVersion": "3.18.3",
   "MinimumGameVersion": "1.5.6",
   "Name": "التعريب العربي المستقل",
   "UniqueID": "Manus.StardewArabicMod",
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }
