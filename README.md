@@ -6,7 +6,7 @@
 
 
 
-![الإصدار](https://img.shields.io/badge/version-1.0.9-green)
+![الإصدار](https://img.shields.io/badge/version-1.0.10-green)
 ![SMAPI](https://img.shields.io/badge/SMAPI-3.18%2B%20%2F%204.x-blue)
 ![اللعبة](https://img.shields.io/badge/Stardew%20Valley-1.5.6%20%2F%201.6-orange)
 ![المنصة](https://img.shields.io/badge/platform-PC%20%2F%20Android-lightgrey)
@@ -15,7 +15,7 @@
 أسماء الأغراض وأوصافها، المهام، الرسائل، الأحداث، المهرجانات، وأسماء الشخصيات —
 مع ربط صحيح للحروف العربية وخط بكسل عربي (Dg Forsha) لعرضها داخل اللعبة.
 
-> الإصدار **1.0.9** مُجرَّب على الجهاز: زال التقطيع (Lag)، وظهرت فقاعات الكلام
+> الإصدار **1.0.10** مُجرَّب على الجهاز: زال التقطيع (Lag)، وظهرت فقاعات الكلام
 > العربية فوق رؤوس الشخصيات مع صندوقها، وزر «تخطي» صار بالعربية.
 
 ## صور من اللعبة
@@ -46,7 +46,7 @@
 ## التركيب
 
 1. ثبّت [SMAPI](https://smapi.io) — الإصدار **3.18+** للعبة **1.5.6**، أو **4.x** للعبة **1.6**.
-2. حمّل ملف الإصدار `stardew-arabic-v1.0.9.zip` من صفحة **Releases** وفكّ ضغطه.
+2. حمّل ملف الإصدار `stardew-arabic-v1.0.10.zip` من صفحة **Releases** وفكّ ضغطه.
 3. انسخ مجلد `stardew-arabic` كاملًا إلى مجلد `Mods` داخل مجلد اللعبة.
 4. شغّل اللعبة عبر SMAPI، ومن قائمة اختيار اللغة اختر **العربية**.
 5. يُحفظ اختيارك في `config.json` (`ArabicEnabled: true`) ويُستعاد تلقائيًا.
@@ -71,7 +71,7 @@
 - **حرف `G`** بعد أسعار الذهب — رمز العملة في اللعبة، موحّد في كل الواجهة.
 - **أسماء الأعلام** مثل `Stardew Valley` و`ConcernedApe`؛ أما في الجمل الظاهرة فتُكتب «جوجا مارت».
 
-## أبرز تغييرات الإصدار 1.0.9
+## أبرز تغييرات الإصدار 1.0.10
 
 - **إصلاح التقطيع**: كان المود يعيد تشكيل كل نص عربي في كل إطار؛ صار التشكيل
   والالتفاف والترجمات مخزّنة مؤقتًا، فاختفى التقطيع على الجهاز.
@@ -97,7 +97,7 @@ dotnet build src/StardewArabicMod.csproj -c Release -p:GamePath="C:\Program File
 ## الشكر والحقوق
 
 - المود الأصلي والترجمة: **Manus AI**.
-- إصلاحات الأداء وفقاعات الكلام وإصدار 1.0.9 والنشر: **Moustafa-devloper**.
+- إصلاحات الأداء وفقاعات الكلام وإصدار 1.0.10 والنشر: **Moustafa-devloper**.
 - هذه ترجمة من صنع المعجبين، غير تابعة لـ ConcernedApe ولا معتمدة منه.
   لعبة Stardew Valley وأصولها ملك لصاحبها © ConcernedApe.
   الكود المصدري مرخّص MIT — انظر ملف [LICENSE](LICENSE).
@@ -112,7 +112,7 @@ dotnet build src/StardewArabicMod.csproj -c Release -p:GamePath="C:\Program File
 
 
 
-![Version](https://img.shields.io/badge/version-1.0.9-green)
+![Version](https://img.shields.io/badge/version-1.0.10-green)
 ![SMAPI](https://img.shields.io/badge/SMAPI-3.18%2B%20%2F%204.x-blue)
 ![Game](https://img.shields.io/badge/Stardew%20Valley-1.5.6%20%2F%201.6-orange)
 ![Platform](https://img.shields.io/badge/platform-PC%20%2F%20Android-lightgrey)
@@ -122,7 +122,7 @@ dialogue, menus, item names and descriptions, quests, mail, events, festivals,
 and NPC names — with proper Arabic letter joining (shaping + RTL) and an
 Arabic pixel font (Dg Forsha) rendered in-game.
 
-> Version **1.0.9** is confirmed working on-device: the lag is fixed, Arabic
+> Version **1.0.10** is confirmed working on-device: the lag is fixed, Arabic
 > speech bubbles appear above NPCs with their bubble box, and the SKIP button
 > shows in Arabic («تخطي»).
 
@@ -154,7 +154,7 @@ Arabic pixel font (Dg Forsha) rendered in-game.
 ## Installation
 
 1. Install [SMAPI](https://smapi.io) — **3.18+** for game **1.5.6**, or **4.x** for game **1.6**.
-2. Download `stardew-arabic-v1.0.9.zip` from the **Releases** page and unzip it.
+2. Download `stardew-arabic-v1.0.10.zip` from the **Releases** page and unzip it.
 3. Copy the whole `stardew-arabic` folder into the `Mods` folder in your game directory.
 4. Launch the game through SMAPI and choose **العربية** (Arabic) in the language menu.
 5. Your choice is saved in `config.json` (`ArabicEnabled: true`) and restored automatically.
@@ -179,7 +179,7 @@ Updating from an older version: delete the old `stardew-arabic` folder first, th
 - **The `G` suffix** on gold prices — the game's currency symbol, kept uniform across the UI.
 - **Proper names** such as `Stardew Valley` and `ConcernedApe`.
 
-## Changelog — v1.0.9 highlights
+## Changelog — v1.0.10 highlights
 
 - **Lag fixed**: the mod used to re-shape every Arabic string on every frame;
   shaping, wrapping, and translation lookups are now cached.
@@ -205,7 +205,7 @@ Then copy the resulting `StardewArabicMod.dll` over the one in the mod folder.
 ## Credits & disclaimer
 
 - Original mod and translation: **Manus AI**.
-- Performance/bubble fixes, v1.0.9 release, and publishing: **Moustafa-devloper**.
+- Performance/bubble fixes, v1.0.10 release, and publishing: **Moustafa-devloper**.
 - This is a fan translation. It is not affiliated with or endorsed by
   ConcernedApe. Stardew Valley and its assets belong to their owner,
   © ConcernedApe. The source code is MIT-licensed — see [LICENSE](LICENSE).
