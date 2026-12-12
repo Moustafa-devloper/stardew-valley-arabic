@@ -1,0 +1,24 @@
+# Normalize line endings for text files
+* text=auto eol=lf
+
+*.md text diff=markdown
+*.json text
+*.yml text
+*.yaml text
+*.cs text diff=csharp
+
+# Mark images as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+
+
+
+
+
+
+
+
+
+
