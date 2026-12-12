@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a crash, broken text, or installation problem
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ... 2. ..."
+  - type: input
+    id: versions
+    attributes:
+      label: Versions (game, SMAPI, mod)
+      placeholder: "e.g. game 1.6, SMAPI 4.x, mod v1.0.10"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: SMAPI log
+      description: Paste a link from smapi.io/log if the game crashed.
