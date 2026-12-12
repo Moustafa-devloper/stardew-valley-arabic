@@ -4,9 +4,9 @@
 
 **النشر والإصلاحات: [@GKD55](https://t.me/GKD55)**
 
-> الإصدار **1.0.10**: حقوق الناشر @GKD55 في زاوية شاشة العنوان.
 
-![الإصدار](https://img.shields.io/badge/version-1.0.10-green)
+
+![الإصدار](https://img.shields.io/badge/version-1.0.9-green)
 ![SMAPI](https://img.shields.io/badge/SMAPI-3.18%2B%20%2F%204.x-blue)
 ![اللعبة](https://img.shields.io/badge/Stardew%20Valley-1.5.6%20%2F%201.6-orange)
 ![المنصة](https://img.shields.io/badge/platform-PC%20%2F%20Android-lightgrey)
@@ -46,7 +46,7 @@
 ## التركيب
 
 1. ثبّت [SMAPI](https://smapi.io) — الإصدار **3.18+** للعبة **1.5.6**، أو **4.x** للعبة **1.6**.
-2. حمّل ملف الإصدار `stardew-arabic-v1.0.10.zip` من صفحة **Releases** وفكّ ضغطه.
+2. حمّل ملف الإصدار `stardew-arabic-v1.0.9.zip` من صفحة **Releases** وفكّ ضغطه.
 3. انسخ مجلد `stardew-arabic` كاملًا إلى مجلد `Mods` داخل مجلد اللعبة.
 4. شغّل اللعبة عبر SMAPI، ومن قائمة اختيار اللغة اختر **العربية**.
 5. يُحفظ اختيارك في `config.json` (`ArabicEnabled: true`) ويُستعاد تلقائيًا.
@@ -110,9 +110,9 @@ dotnet build src/StardewArabicMod.csproj -c Release -p:GamePath="C:\Program File
 
 **Published & fixes: [@GKD55](https://t.me/GKD55)**
 
-> Version **1.0.10**: publisher credit @GKD55 in the title-screen corner.
 
-![Version](https://img.shields.io/badge/version-1.0.10-green)
+
+![Version](https://img.shields.io/badge/version-1.0.9-green)
 ![SMAPI](https://img.shields.io/badge/SMAPI-3.18%2B%20%2F%204.x-blue)
 ![Game](https://img.shields.io/badge/Stardew%20Valley-1.5.6%20%2F%201.6-orange)
 ![Platform](https://img.shields.io/badge/platform-PC%20%2F%20Android-lightgrey)
@@ -154,7 +154,7 @@ Arabic pixel font (Dg Forsha) rendered in-game.
 ## Installation
 
 1. Install [SMAPI](https://smapi.io) — **3.18+** for game **1.5.6**, or **4.x** for game **1.6**.
-2. Download `stardew-arabic-v1.0.10.zip` from the **Releases** page and unzip it.
+2. Download `stardew-arabic-v1.0.9.zip` from the **Releases** page and unzip it.
 3. Copy the whole `stardew-arabic` folder into the `Mods` folder in your game directory.
 4. Launch the game through SMAPI and choose **العربية** (Arabic) in the language menu.
 5. Your choice is saved in `config.json` (`ArabicEnabled: true`) and restored automatically.
